@@ -4,3 +4,6 @@
 # News
 
 - [2023/07/12 - Run Registry and CERN SSO migration](./20230712_SSO_Migration)
+
+***
+_Dates are in YYYY/MM/DD_
