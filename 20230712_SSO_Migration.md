@@ -1,4 +1,4 @@
-# CERN SSO Migration
+# Run Registry and CERN SSO Migration
 
 ## Introduction
 
@@ -38,7 +38,7 @@ pip install --index-url https://test.pypi.org/simple runregistry==1.0.0
 
 ### Step 3/3: Set your environment variables.
 
-You will need to export the following environment variables:
+You will need to export the following environment variables before running your application:
 
 ```bash
 SSO_CLIENT_ID=<your client id>
@@ -48,3 +48,10 @@ ENVIRONMENT=qa
 You can either do that:
 - by exporting those variables directly in your environment or 
 - by creating a file named `.env` in the root of your project, containing the lines above.
+
+> **Note:**
+> Once version 1.0.0 is released, you should expect to remove the `ENVIRONMENT=qa` from your evnironment variables.
+
+## Support
+
+Feel free to contact cms-dqm-coreteam@cern.ch in case you face any difficulties.
