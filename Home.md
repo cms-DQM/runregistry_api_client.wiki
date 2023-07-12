@@ -1,1 +1,3 @@
-Welcome to the runregistry_api_client wiki!
+# Welcome
+
+This is the wiki for the `runregistry` Python package.
