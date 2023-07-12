@@ -52,6 +52,8 @@ You can either do that:
 > **Note:**
 > Once version 1.0.0 is released, you should expect to remove the `ENVIRONMENT=qa` from your evnironment variables.
 
+And that should do it. If all went well, you should be now accessing Run Registry through the new CERN SSO.
+
 ## Support
 
 Feel free to contact cms-dqm-coreteam@cern.ch in case you face any difficulties.
