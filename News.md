@@ -1,4 +1,5 @@
-[//]: # All those nested links need to be created by hand, unfortunately
+[//]: # (That's what comments look in MD, ew)
+[//]: # (All those nested links below need to be created by hand, unfortunately)
 
 # News
 
