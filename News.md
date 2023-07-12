@@ -3,4 +3,4 @@
 
 # News
 
-- [SSO migration](./20230712_SSO_Migration)
+- [2023/07/12 - CERN SSO migration](./20230712_SSO_Migration)
