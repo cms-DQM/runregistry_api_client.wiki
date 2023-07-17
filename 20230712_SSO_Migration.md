@@ -12,7 +12,7 @@ As of version 1.0.0, the `runregistry` package will be only working with the new
 
 ## Upgrading your application to authenticate through the new SSO
 
-> **Warning:**
+> **Warning**
 > As we are still in a transitional period, expect this procedure to slightly change until September 1st.
 
 ### Step 1/3: Registering your application
@@ -33,7 +33,7 @@ Then, install the **test** `runregistry` package:
 pip install --index-url https://test.pypi.org/simple runregistry==1.0.0
 ```
 
-> **Note:**
+> **Note**
 > `runregistry` version 1.0.0 has not been tested thoroughly yet, which is why you will need to install it from the **test** PyPI repository. We will update you through this Wiki once it can be installed through the production PyPI repository.
 
 ### Step 3/3: Set your environment variables.
@@ -49,7 +49,7 @@ You can either do that:
 - by exporting those variables directly in your environment or 
 - by creating a file named `.env` in the root of your project, containing the lines above.
 
-> **Note:**
+> **Note**
 > Once version 1.0.0 is released, you should expect to remove the `ENVIRONMENT=qa` from your evnironment variables.
 
 And that should do it. If all went well, you should be now accessing Run Registry through the new CERN SSO.
