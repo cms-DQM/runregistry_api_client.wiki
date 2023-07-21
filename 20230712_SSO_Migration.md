@@ -46,7 +46,7 @@ SSO_CLIENT_SECRET=<your client secret>
 ENVIRONMENT=qa
 ```
 You can either do that:
-- by exporting those variables directly in your environment or 
+- by `export`ing those variables directly in your terminal or 
 - by creating a file named `.env` in the root of your project, containing the lines above.
 
 > **Note**
