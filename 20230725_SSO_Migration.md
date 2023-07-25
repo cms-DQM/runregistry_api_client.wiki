@@ -43,7 +43,7 @@ pip install cernrequests>=0.4.1
 Then, install the latest `runregistry` package:
 ```bash
 pip install runregistry>=1.0.0
-``
+```
 
 #### Step 3/3: Set your environment variables.
 
