@@ -4,7 +4,9 @@ The final date that the Run Registry SSO migration will take place is **Monday, 
 
 ## Steps to update your client
 
-### Updating from the QA client
+### Updating from the QA test client
+
+If you are already using the test client mentioned [in the previous post](../20230712_SSO_Migration), follow this procedure.
 
 #### Step 1: Remove the `ENVIRONMENT` variable.
 
