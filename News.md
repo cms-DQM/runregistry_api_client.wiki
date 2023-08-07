@@ -2,6 +2,7 @@
 [//]: # (All those nested links below need to be created by hand, unfortunately)
 
 # News
+- [2023/08/07 - SSO migration](./20230807_SSO_Migration)
 - [2023/07/25 - Planned SSO migration, August 7th](./20230725_SSO_Migration)
 - [2023/07/12 - Run Registry and CERN SSO migration](./20230712_SSO_Migration)
 
