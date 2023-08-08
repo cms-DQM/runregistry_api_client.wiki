@@ -21,7 +21,7 @@ python -m pip uninstall runregistry
 python -m pip install runregistry>=1.0.0
 ``` 
 > **Note**
-> Edit (2023/08/08), the `runregistry` package has now been published to PyPI.
+> Edit (2023/08/08): the `runregistry` package has now been published to PyPI.
 
 You should now be using the main production SSO proxy of Run Registry.
 
