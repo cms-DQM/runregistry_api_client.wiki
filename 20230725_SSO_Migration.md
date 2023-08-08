@@ -21,7 +21,7 @@ python -m pip uninstall runregistry  # remove the one installed from the Test Py
 python -m pip install runregistry>=1.0.0  # install from PyPI
 ``` 
 > **Note**
-> Make sure to remove any use of `--index-url https://test.pypi.org/simple` from your package installation procedure, to make sure you are no longer using the Test PyPI repository. 
+> Make sure to remove any use of `--index-url https://test.pypi.org/simple` from your package installation procedure and `requirements.txt` file, to make sure you are no longer using the Test PyPI repository. 
 
 Your script is now using the main production SSO proxy of Run Registry.
 
