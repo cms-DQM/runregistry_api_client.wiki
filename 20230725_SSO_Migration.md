@@ -23,7 +23,7 @@ python -m pip install runregistry>=1.0.0
 > **Note**
 > Edit (2023/08/08): the `runregistry` package has now been published to PyPI.
 
-You should now be using the main production SSO proxy of Run Registry.
+Your script is now using the main production SSO proxy of Run Registry.
 
 ### Updating from version `0.2.8`
 
