@@ -17,11 +17,11 @@ Depending on your setup, you should either edit your `.env` file to remove the `
 Using the `python` from your virtual environment, run:
 
 ```bash
-python -m pip uninstall runregistry
-python -m pip install runregistry>=1.0.0
+python -m pip uninstall runregistry  # remove the one installed from the Test PyPI repository
+python -m pip install runregistry>=1.0.0  # install from PyPI
 ``` 
 > **Note**
-> Edit (2023/08/08): the `runregistry` package has now been published to PyPI.
+> Make sure to remove any use of `--index-url https://test.pypi.org/simple` from your package installation procedure, to make sure you are no longer using the Test PyPI repository. 
 
 Your script is now using the main production SSO proxy of Run Registry.
 
